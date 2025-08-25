@@ -1,0 +1,20 @@
+.app-content {
+    overflow: hidden;
+    height: 100%;
+}
+
+.label-field {
+   margin-right: 1rem;
+}
+
+p-toolbar {
+    position: relative;
+}
+
+.toolbar-title-absolute {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+}

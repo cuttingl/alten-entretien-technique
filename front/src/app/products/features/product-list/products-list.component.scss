@@ -1,0 +1,82 @@
+:host {
+    display: block;
+    height: 100%;
+    overflow: auto;
+
+    .product-badge {
+        border-radius: 2px;
+        padding: 0.25em 0.5rem;
+        text-transform: uppercase;
+        font-weight: 700;
+        font-size: 12px;
+        letter-spacing: .3px;
+
+        &.status-instock {
+            background: #C8E6C9;
+            color: #256029;
+        }
+
+        &.status-outofstock {
+            background: #FFCDD2;
+            color: #C63737;
+        }
+
+        &.status-lowstock {
+            background: #FEEDAF;
+            color: #8A5340;
+        }
+    }
+
+    .product-details {
+        padding: 1rem;
+
+        p {
+            margin-bottom: 1rem;
+        }
+    }
+
+    .grid>div {
+        flex: 1 0 100% !important;
+        max-width: 100% !important;
+    }
+
+    ::ng-deep .p-card {
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25) !important;
+        position: relative;
+
+        .p-card-title.ng-star-inserted {
+            font-size: larger;
+        }
+    }
+
+    .delete-button {
+        position: absolute;
+        top: .5rem;
+        right: .5rem;
+        width: 32px;
+        height: 32px;
+        padding: 0;
+        border: none;
+        background: transparent url("/assets/icons/supprimer.png") center/contain no-repeat;
+        cursor: pointer;
+        outline: none;
+
+        &:hover {
+            transform: scale(1.05);
+        }
+
+        &:active {
+            transform: scale(.95);
+        }
+    }
+
+    ::ng-deep .admin-product,
+    ::ng-deep .admin-product.p-card,
+    ::ng-deep .admin-product .p-card,
+    ::ng-deep .admin-product .p-card-body,
+    ::ng-deep .p-card.admin-product,
+    ::ng-deep .p-card.admin-product .p-card-body {
+        background-color: #ffecec !important;
+        border: 1px solid #f5c2c2 !important;
+    }
+}

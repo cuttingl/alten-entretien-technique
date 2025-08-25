@@ -1,0 +1,5 @@
+com/alten/product/entity/Product.class
+com/alten/product/entity/Product$InventoryStatus.class
+com/alten/product/controller/ProductController.class
+com/alten/product/repository/ProductRepository.class
+com/alten/AltenApplication.class
